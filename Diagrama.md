@@ -1,1 +1,0 @@
-![Diagrama](http://imgur.com/a/CN8GY)
