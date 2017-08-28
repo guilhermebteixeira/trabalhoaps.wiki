@@ -61,7 +61,7 @@ E1.2. O usuário decide desistir da compra e cancela a mesma.
 E1.3. Retorna ao fluxo principal em P1. (MSG002)
 
 
-## E2. Troca de método de pagamento
+** E2. Troca de método de pagamento**
 
 E2.1 Após P5 ou A2.1 o usuário decide trocar o método de pagamento
 
