@@ -1,9 +1,11 @@
 ### CdU001 - Especificação do Caso de Uso
 # **Resumo:** 
 **Tipo:** Concreto 
+
 **Atores:** User 
  * _Primário:_ User 
  * _Secundário:_ 
+
 ## Fluxo Principal de Eventos: 
 P1. O Sistema exibe a tela inicial 
 
