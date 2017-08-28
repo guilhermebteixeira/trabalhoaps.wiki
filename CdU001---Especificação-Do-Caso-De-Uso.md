@@ -1,29 +1,34 @@
-### CdU001 - Especificação do Caso de Uso
-# **Resumo:** 
-**Tipo:** Concreto 
+# CdU001 – Fazer assinatura premium
 
-**Atores:** User 
- * _Primário:_ User 
- * _Secundário:_ 
+# Resumo: Efetuar a compra da assinatura premium dá diversos benefícios para jogar nos servidores da gamersclub.
 
-## Fluxo Principal de Eventos: 
-P1. O Sistema exibe a tela inicial 
+**Tipo: Concreto**
 
-P2. O usuário seleciona a opção de efetuar assinatura 
+**Atores: User**
 
-P3. O sistema apresenta os beneficios da assinatura 
+* _Primário: User_
+* _Secundário: _
 
-P4. O sistema apresenta as opções de pagamento 
+## Fluxo Principal de Eventos:
+P1. O Sistema exibe a tela inicial
 
-P5. O Usuário solicita a compra da assinatura 
+P2. O usuário seleciona a opção de efetuar assinatura
 
-P6. O Sistema aprova a compra 
+P3. O sistema apresenta os beneficios da assinatura
 
-P7. O Usuário realiza o pagamento  
+P4. O sistema apresenta as opções de pagamento
 
-P8. O sistema confirma a compra  
+P5. O usuário solicita a compra da assinatura
 
-P9. O sistema altera a assinatura de 'grátis' para 'premium' 
+P6. O sistema redireciona para a página de inserção dos dados da forma de pagamento.
+
+P7. O usuário preenche os campos com os dados. 
+
+P8. O Usuário confirma a compra
+
+P9. O sistema aprova a solicitação da compra
+
+P10. O sistema altera a assinatura de 'grátis' para 'premium'
 
 
 ## Fluxos Alternativos:  
