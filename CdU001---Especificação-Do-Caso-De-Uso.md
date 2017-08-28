@@ -5,8 +5,7 @@
  * _Primário:_ User 
  * _Secundário:_ 
 ## Fluxo Principal de Eventos: 
-P1. O Sistema exibe a tela inicial 
-P2. O usuário seleciona a opção de efetuar assinatura 
+P1. O Sistema exibe a tela inicial P2. O usuário seleciona a opção de efetuar assinatura 
 P3. O sistema apresenta os beneficios da assinatura 
 P4. O sistema apresenta as opções de pagamento 
 P5. O Usuário solicita a compra da assinatura 
