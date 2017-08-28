@@ -1,7 +1,11 @@
 ## CdU001 – Fazer assinatura premium
+
 **Resumo: Efetuar a compra da assinatura premium dá diversos benefícios para jogar nos servidores da gamersclub.**
+
 Tipo: Concreto
+
 Atores: User
+
 _Primário: User_
 _Secundário: _
 
