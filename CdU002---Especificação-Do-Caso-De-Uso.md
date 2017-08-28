@@ -1,6 +1,7 @@
 ## CdU002 – Jogar Partida
 
-### Resumo: Este caso de uso se refere ao user escolher um modo de jogo ou aguardar no lobby se a partida já estiver em andamento
+### Resumo:
+Este caso de uso se refere ao user escolher um modo de jogo ou aguardar no lobby se a partida já estiver em andamento
 
 ### Tipo: Concreto
 
