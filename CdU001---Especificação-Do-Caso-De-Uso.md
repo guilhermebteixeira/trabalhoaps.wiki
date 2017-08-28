@@ -7,7 +7,7 @@
 **Atores: User**
 
 * _Primário: User_
-* _Secundário: _
+* _Secundário:_
 
 ## Fluxo Principal de Eventos:
 P1. O Sistema exibe a tela inicial
