@@ -1,11 +1,13 @@
 ## CdU001 – Fazer assinatura premium
 **Regras de Negócio:**
+
 RN001: Se o usuário inserir um método de pagamento, o sistema redireciona o usuário para a página de inserção de dados do pagamento.
 
 RN002: Se a comprar for aprovada o sistema tem alterar os dados do cadastro do usuário de 'grátis' para 'premium'.
 
 **Mensagens do Sistema:**
-MSG001: "Compra Aprovada"
+
+MSG001: "Compra Aprovada!"
 
 MSG002: “Compra cancelada. Pedimos desculpas por algum problema.”
 
