@@ -6,8 +6,8 @@ Tipo: Concreto
 
 Atores: User
 
-_Primário: User_
-_Secundário: _
+**_Primário:_** User
+**_Secundário: _**
 
 ## Fluxo Principal de Eventos:
 
