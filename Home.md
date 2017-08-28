@@ -1,5 +1,5 @@
 ## Documentação do Sistema
-* [Diagramas](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Diagrama)
+* [Diagramas](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Diagramas)
 * [Regras de Negócio e Mensagens do sistema](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema)
 * [Requisitos Não Funcionais](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Requisitos-N%C3%A3o-Funcionais)
 * [Protótipos](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Prot%C3%B3tipos)
