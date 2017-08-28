@@ -1,5 +1,5 @@
 ## Documentação do Sistema
-* Diagrama
+* [Diagrama](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Diagrama)
 * Regras de negócio
 * Requisitos não funcionais
 
