@@ -40,6 +40,7 @@ A2.3 Após isso o usuário é redirecionado para o site
 
 
 ## Fluxos de Exceção: 
+
 **E1. Cancelamento de compra**
 
 E1.1. Após P6 ou A2.1 
@@ -47,6 +48,7 @@ E1.1. Após P6 ou A2.1
 E1.2. O usuário decide desistir da compra e cancelar a mesma [msg001] 
 
 E1.3. Retorna ao fluxo principal em P1 
+
 
 
 **E2. Troca de método de pagamento**
