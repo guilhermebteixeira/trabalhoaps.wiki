@@ -1,4 +1,4 @@
-### Documentação do Sistema
+## Documentação do Sistema
 * Diagrama
 * Regras de negócio
 * Requisitos não funcionais
