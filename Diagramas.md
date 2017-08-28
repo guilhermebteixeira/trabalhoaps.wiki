@@ -1,1 +1,1 @@
-![https://scontent.fpoa7-1.fna.fbcdn.net/v/t34.0-12/21208809_1102020779927885_1823181994_n.png?oh=c2bdbbb10cf4d1865aba94f004cccc2b&oe=59A7201F](Diagrama)
+![Diagrama](https://scontent.fpoa7-1.fna.fbcdn.net/v/t34.0-12/21208809_1102020779927885_1823181994_n.png?oh=c2bdbbb10cf4d1865aba94f004cccc2b&oe=59A7201F)
