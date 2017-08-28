@@ -35,14 +35,14 @@ P10. O sistema altera a assinatura de 'grátis' para 'premium'
 
 ## Fluxos Alternativos:
 
-**A1 O usuário retorna ao menu principal**
+**A1** O usuário retorna ao menu principal
 
 A1.1 Entre P2 e P4, e em P9. O sistema apresenta uma opção de voltar para menu inicial.
 
 A1.2 O usuário clica na opção e é redirecionado para o menu inicial.
 
 
-**A2 O usuário escolhe como alterar o método de pagamento**
+**A2** O usuário escolhe como alterar o método de pagamento
 
 A2.1 Com isso, o usuário é redirecionado para outro site
 
