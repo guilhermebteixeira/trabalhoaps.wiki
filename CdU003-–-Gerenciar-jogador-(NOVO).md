@@ -38,8 +38,12 @@ P10. O sistema apresenta as opções para o administrador gerenciar o jogador.
 P11. O administrador escolhe banir temporariamente. (A1,A2)
 ([PROTÓTIPO](https://github.com/guilhermebteixeira/trabalhoaps/blob/master/P11.png))
 
-P12. O sistema modifica o estado do jogador. ([RN002](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn002-2))
-([PROTÓTIPO](https://app.moqups.com/ShadowBRHu3/ol5QEHKhyg/view/page/a0895010c))
+P12. O sistema apresenta um campo de texto para o administrador descrever o motivo da punição. ([PROTÓTIPO](https://github.com/guilhermebteixeira/trabalhoaps/blob/master/P12.png))
+
+P13. O administrador preenche o campo de texto.
+
+P14. O sistema modifica o estado do jogador. ([RN002](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn002-2))
+([PROTÓTIPO](https://github.com/guilhermebteixeira/trabalhoaps/blob/master/P13.png))
 
 ## Fluxos Alternativos:
 
