@@ -15,7 +15,7 @@ Atores: Administrador.
 P1. O administrador solicita gerenciar jogador. 
 
 P2. O sistema notifica sobre a presença de novas denúncias. ([MSG001](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg001))
-([PROTÓTIPO](https://app.moqups.com/ShadowBRHu3/ol5QEHKhyg/view/page/aa9df7b72))
+([PROTÓTIPO](https://github.com/guilhermebteixeira/trabalhoaps/blob/master/P2.png))
 
 P3. O administrador solicita ver as denúncias. (E1)
 
