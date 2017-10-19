@@ -14,7 +14,7 @@ Atores: Administrador.
 
 P1. O administrador solicita gerenciar jogador. 
 
-P2. O sistema notifica sobre a presença de novas denúncias.([RN001](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn001-2))
+P2. O sistema notifica sobre a presença de novas denúncias.([RN001](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn001-2)),
 ([PROTÓTIPO](https://github.com/guilhermebteixeira/trabalhoaps/blob/master/P2.png))
 
 P3. O administrador solicita ver as denúncias. 
@@ -42,7 +42,7 @@ P12. O sistema apresenta um campo de texto para o administrador descrever o moti
 
 P13. O administrador preenche o campo de texto.
 
-P14. O sistema modifica o estado do jogador.([PROTÓTIPO](https://github.com/guilhermebteixeira/trabalhoaps/blob/master/P13.png))
+P14. O sistema modifica o estado do jogador.([RN002](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn002-2)),([PROTÓTIPO](https://github.com/guilhermebteixeira/trabalhoaps/blob/master/P13.png))
 
 ## Fluxos Alternativos:
 
@@ -59,7 +59,7 @@ A1.4. O sistema apresenta para o jogador a mensagem do administrador.
 A1.5. O administrador é redirecionado para P14.
 
  
- ([RN002](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn002-2))
+ 
  ([RN003](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn003))
  ([RN004](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn004))
  ([RN005](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn005))
