@@ -52,10 +52,10 @@ O delator deve ser notificado após a verificação da denúncia.
 O administrador tem que selecionar pelo menos uma denúncia.
 
 ### * RN004: 
-O administrador só pode analisar uma denúncia por vez.
+O administrador tem que ver a partida e ver o histórico para enviar feedback.
 
 ### * RN005: 
-O jogador só pode ter um tipo de assinatura.
+
 
 ## **Mensagens do Sistema:**
 
