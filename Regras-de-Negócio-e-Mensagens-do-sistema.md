@@ -60,13 +60,13 @@ O administrador deve enviar um mensagem para o jogador punido.
 ## **Mensagens do Sistema:**
 
 ### * MSG001: 
-"Escolha entre banir temporariamente ou banir permanentemente ou cancelar assinatura."
+"Escolha entre banir temporariamente, banir permanentemente ou cancelar assinatura."
 
 ### * MSG002: 
 "Confira a lista de novas denúncias."
 
 ### * MSG003:
-"Assinatura atualizada com sucesso."
+"Análise conclúida."
 
 ### * MSG004:
 "Selecione um jogador para visualizar suas respectivas informações."
