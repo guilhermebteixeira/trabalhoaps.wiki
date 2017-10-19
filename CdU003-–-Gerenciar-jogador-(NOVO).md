@@ -33,7 +33,7 @@ P8. O administrador solicita o histórico do jogador denunciado.,
 P9. O administrador informa o novo estado da denúncia.
 ([PROTÓTIPO](https://github.com/guilhermebteixeira/trabalhoaps/blob/master/P9.png))
 
-P10. O sistema apresenta as opções para o administrador gerenciar o jogador.
+P10. O sistema apresenta as opções para o administrador gerenciar o jogador. ([MSG001](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg001-2))
 
 P11. O administrador escolhe banir temporariamente. (A1,A2)
 ([PROTÓTIPO](https://github.com/guilhermebteixeira/trabalhoaps/blob/master/P11.png))
@@ -58,13 +58,6 @@ A1.4. O sistema apresenta para o jogador a mensagem do administrador.
 
 A1.5. O administrador é redirecionado para P14.
 
- 
- 
- 
- 
- 
- ([MSG001](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg001-2))
- ([MSG002](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg002-2))
  ([MSG003](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg003-1)) 
  ([MSG004](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg004))
  ([MSG005](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg005))
