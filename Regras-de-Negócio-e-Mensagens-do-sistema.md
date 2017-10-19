@@ -43,7 +43,7 @@ O usuário entra em uma fila de espera para se conectar ao servidor.
 ## **Regras de Negócio:**
 
 ### * RN001: 
-O pagamento deve ter sido aprovado para alterar o estado. 
+O sistema deve notificar a cada 6 horas.
 
 ### * RN002: 
 O delator deve ser notificado após a verificação da denúncia.
