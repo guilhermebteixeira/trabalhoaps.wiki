@@ -38,3 +38,44 @@ O usuário entra em uma fila de espera para se conectar ao servidor.
 ### * MSG002: 
 "Partida encontrada com sucesso"
 
+## CdU003 – Gerenciar Jogador
+
+## **Regras de Negócio:**
+
+### * RN001: 
+O pagamento deve ter sido aprovado para alterar o estado. 
+
+### * RN002: 
+O jogador deve ser notificado caso seja denunciado.
+
+### * RN003: 
+O sistema tem que notificar ao administrador sobre novas denúncias a cada 6 horas.
+
+### * RN004: 
+O administrador só pode analisar uma denúncia por vez.
+
+### * RN005: 
+O jogador só pode ter um tipo de assinatura.
+
+## **Mensagens do Sistema:**
+
+### * MSG001: 
+"Escolha uma ferramenta."
+
+### * MSG002: 
+"Confira a lista de novas denúncias."
+
+### * MSG003:
+"Assinatura atualizada com sucesso."
+
+### * MSG004:
+"Selecione um jogador para visualizar suas respectivas informações."
+
+### * MSG005:
+"Selecione uma denúncia a ser analisada."
+
+### * MSG006:
+"Nenhuma denúncia encontrada! Dia de sucesso!"
+
+### * MSG007:
+"Nenhum novo pagamento encontrado!"
