@@ -21,7 +21,7 @@ P3. O administrador solicita ver as denúncias.
 
 P4. O sistema apresenta uma lista com as denúncias. ([PROTÓTIPO](https://github.com/guilhermebteixeira/trabalhoaps/blob/master/P4.png))
 
-P5. O administrador seleciona uma denúncia a ser analisada.
+P5. O administrador seleciona uma denúncia a ser analisada. ([RN003](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn003))
 
 P6. O sistema apresenta as opções para analisar a denúncia. 
 ([PROTÓTIPO](https://github.com/guilhermebteixeira/trabalhoaps/blob/master/P6.png))
@@ -60,7 +60,7 @@ A1.5. O administrador é redirecionado para P14.
 
  
  
- ([RN003](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn003))
+ 
  ([RN004](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn004))
  ([RN005](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn005))
  ([MSG001](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg001-2))
