@@ -25,18 +25,20 @@ P5. O administrador seleciona uma denúncia a ser analisada.
 
 P6. O sistema apresenta as opções para analisar a denúncia. ([MSG005](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg005))
 ([PROTÓTIPO](https://app.moqups.com/ShadowBRHu3/ol5QEHKhyg/view/page/a84b63d67))
-P6.1 O administrador assiste a partida.
-P6.2 O administrador solicita o histórico do jogador denunciado.,
 
-P7. O administrador informa o novo estado da denúncia. ([RN004](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn004), E1)
+P7 O administrador assiste a partida.
+
+P8 O administrador solicita o histórico do jogador denunciado.,
+
+P9. O administrador informa o novo estado da denúncia. ([RN004](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn004), E1)
 ([PROTÓTIPO](https://app.moqups.com/ShadowBRHu3/ol5QEHKhyg/view/page/a589a391f))
 
-P8. O sistema apresenta as opções para o administrador gerenciar o jogador.
+P10. O sistema apresenta as opções para o administrador gerenciar o jogador.
 
-P9. O administrador escolhe banir temporariamente. (A1,A2)
+P11. O administrador escolhe banir temporariamente. (A1,A2)
 ([PROTÓTIPO](https://app.moqups.com/ShadowBRHu3/ol5QEHKhyg/view/page/a73dc53c2))
 
-P10. O sistema modifica o estado do jogador. ([RN002](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn002-2))
+P12. O sistema modifica o estado do jogador. ([RN002](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn002-2))
 ([PROTÓTIPO](https://app.moqups.com/ShadowBRHu3/ol5QEHKhyg/view/page/a0895010c))
 
 ## Fluxos Alternativos:
