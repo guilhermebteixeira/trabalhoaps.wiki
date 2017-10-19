@@ -61,7 +61,7 @@ A1.4. O sistema apresenta para o jogador a mensagem do administrador.
 
 A1.6. O administrador seleciona o tipo de assinatura. ([RN005](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn005))
 
-A1.7. O sistema atualiza o tipo de assinatura. ([MSG003](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg003))
+A1.7. O sistema atualiza o tipo de assinatura. ([MSG003](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg003)) 
 
 
 
