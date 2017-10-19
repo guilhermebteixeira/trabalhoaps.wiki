@@ -38,15 +38,11 @@ P10. O sistema modifica o estado do jogador. ([RN002](https://github.com/guilher
 
 **A1** O administrador escolhe banir permanentemente o jogador denunciado.
 
-A1.1. O administrador avalia a gravidade da denúncia.
+A1.1. O administrador informa ao jogador o motivo de seu banimento.
 
-A1.2. O sistema apresenta . ([MSG004](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg004))
+A1.2. O sistema altera o estado do jogador. . ([MSG004](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg004))
 
-A1.3. O administrador seleciona um determinado usuário e suas informações. (A2)
-
-A1.4. O sistema apresenta as informações do usuário.
-
-A1.5. O administrador verifica o pagamento do usuário. ([RN001](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn001))
+ ([RN001](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn001-2))
 
 A1.6. O administrador seleciona o tipo de assinatura. ([RN005](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn005))
 
