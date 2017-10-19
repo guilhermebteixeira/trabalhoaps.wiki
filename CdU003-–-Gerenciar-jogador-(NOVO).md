@@ -76,7 +76,7 @@ E1.3. O administrador é redirecionado para P2.
 
 
 
-** E2. Não possui novos pagamentos.**
+**E2. Não possui novos pagamentos.**
 
 E2.1. O administrador solicita os novos pagamentos. 
 
