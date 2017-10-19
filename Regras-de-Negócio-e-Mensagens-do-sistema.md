@@ -49,7 +49,7 @@ O sistema deve notificar a cada 6 horas.
 O delator deve ser notificado após a verificação da denúncia.
 
 ### * RN003: 
-O sistema tem que notificar ao administrador sobre novas denúncias a cada 6 horas.
+O administrador tem que selecionar pelo menos uma denúncia.
 
 ### * RN004: 
 O administrador só pode analisar uma denúncia por vez.
