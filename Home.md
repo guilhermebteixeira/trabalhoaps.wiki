@@ -9,3 +9,6 @@
 
 * [CdU002 - Especificação Do Caso De Uso - Jogar Partida](https://github.com/guilhermebteixeira/trabalhoaps/wiki/CdU002---Especifica%C3%A7%C3%A3o-Do-Caso-De-Uso)
 
+* [CdU003 - Especificação Do Caso De Uso - Gerenciar Jogador](https://github.com/guilhermebteixeira/trabalhoaps/wiki/CdU003-%E2%80%93-Gerenciar-jogador-(NOVO))
+
+
