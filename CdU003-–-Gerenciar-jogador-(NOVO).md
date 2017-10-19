@@ -12,9 +12,9 @@ Atores: Administrador.
 
 ## Fluxo Principal de Eventos:
 
-P1. O administrador solicita gerenciar usuario
+P1. O administrador solicita gerenciar jogador.
 
-P2. O sistema apresenta as denúncias recebidas. ([MSG001](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg001))
+P2. O sistema apresenta as novas denúncias recebidas. ([MSG001](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg001))
 
 P3. O administrador escolhe e analisa as denúncias. (A1,E1)
 
@@ -34,7 +34,7 @@ P10. O sistema modifica o estado da denúncia e notifica o delator.
 
 ## Fluxos Alternativos:
 
-**A1** O administrador escolhe gerenciar assinatura.
+**A1** O administrador cancela assinatura.
 
 A1.1. O administrador solicita a lista de usuários que realizaram o pagamento. (E2)
 
@@ -52,7 +52,7 @@ A1.7. O sistema atualiza o tipo de assinatura. ([MSG003](https://github.com/guil
 
 
 
-**A2** O administrador escolhe gerenciar usuário.
+**A2** O administrador escolhe banir permanentemente.
 
 A2.1. O administrador solicita as ferramentas de gerenciamento.
 
