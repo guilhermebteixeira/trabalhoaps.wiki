@@ -1,1 +1,1 @@
-![Diagrama](https://github.com/guilhermebteixeira/trabalhoaps/blob/master/Analisar%20Denuncia.png)
+![Diagrama](https://github.com/guilhermebteixeira/trabalhoaps/blob/master/Gerenciar%20Jogador.png)
