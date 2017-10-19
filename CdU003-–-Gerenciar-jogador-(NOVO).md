@@ -47,7 +47,7 @@ P14. O sistema modifica o estado do jogador. ([RN002](https://github.com/guilher
 
 ## Fluxos Alternativos:
 
-**A1** O administrador escolhe banir permanentemente o jogador denunciado.
+**A1 O administrador escolhe banir permanentemente o jogador denunciado.**
 
 A1.1. O sistema apresenta um campo de texto para o administrador descrever o motivo do banimento.
 
@@ -65,7 +65,7 @@ A1.7. O sistema atualiza o tipo de assinatura. ([MSG003](https://github.com/guil
 
 
 
-**A2** O administrador escolhe cancelar assinatura.
+**A2 O administrador escolhe cancelar assinatura.**
 
 A2.1. O administrador solicita as ferramentas de gerenciamento.
 
