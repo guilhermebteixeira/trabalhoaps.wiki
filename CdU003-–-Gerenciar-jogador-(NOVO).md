@@ -18,7 +18,7 @@ P2. O sistema notifica sobre a presença de novas denúncias. ([MSG001](https://
 
 P3. O administrador solicita ver as denúncias. (E1)
 
-P4. O sistema apresenta uma lista com as denúncias. ([MSG002](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg002), [RNG003](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn003))
+P4. O sistema apresenta uma lista com as denúncias. ([MSG002](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg002), [RNG003](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn003)) ([LINK](https://app.moqups.com/ShadowBRHu3/ol5QEHKhyg/view/page/ab40e9361))
 
 P5. O administrador seleciona uma denúncia a ser analisada.
 
