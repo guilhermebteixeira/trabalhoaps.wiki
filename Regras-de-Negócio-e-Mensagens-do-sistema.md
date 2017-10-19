@@ -46,7 +46,7 @@ O usuário entra em uma fila de espera para se conectar ao servidor.
 O pagamento deve ter sido aprovado para alterar o estado. 
 
 ### * RN002: 
-O jogador deve ser notificado caso seja denunciado.
+O delator deve ser notificado após a verificação da denúncia.
 
 ### * RN003: 
 O sistema tem que notificar ao administrador sobre novas denúncias a cada 6 horas.
