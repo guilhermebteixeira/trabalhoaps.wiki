@@ -55,7 +55,7 @@ O administrador tem que selecionar pelo menos uma denúncia.
 O administrador tem que ver a partida e ver o histórico para enviar feedback.
 
 ### * RN005: 
-
+O administrador deve enviar um mensagem para o jogador punido.
 
 ## **Mensagens do Sistema:**
 
