@@ -13,14 +13,23 @@ Atores: Administrador.
 ## Fluxo Principal de Eventos:
 
 P1. O administrador solicita gerenciar usuario
+
 P2. O sistema apresenta as denúncias recebidas. ([MSG001](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg001))
+
 P3. O administrador escolhe e analisa as denúncias. (A1,E1)
+
 P4. O sistema notifica sobre as novas denúncias feitas pelos usuários. ([MSG002](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg002), [RNG003](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn003))
+
 P5. O administrador solicita as denúncias recebidas.
+
 P6. O sistema apresenta as denúncias. ([MSG005](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg005))
+
 P7. O administrador seleciona uma denúncia. ([RN004](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn004))
+
 P8. O sistema apresenta a denúncia selecionada.
+
 P9. O administrador analisa a denúncia e solicita a modificação do estado da denúncia.
+
 P10. O sistema modifica o estado da denúncia e notifica o delator.
 
 ## Fluxos Alternativos:
