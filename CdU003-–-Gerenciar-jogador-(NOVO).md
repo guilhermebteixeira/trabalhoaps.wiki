@@ -26,9 +26,9 @@ P5. O administrador seleciona uma denúncia a ser analisada.
 P6. O sistema apresenta as opções para analisar a denúncia. ([MSG005](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg005))
 ([PROTÓTIPO](https://github.com/guilhermebteixeira/trabalhoaps/blob/master/P6.png))
 
-P7 O administrador assiste a partida.
+P7. O administrador assiste a partida.
 
-P8 O administrador solicita o histórico do jogador denunciado.,
+P8. O administrador solicita o histórico do jogador denunciado.,
 
 P9. O administrador informa o novo estado da denúncia. ([RN004](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn004), E1)
 ([PROTÓTIPO](https://github.com/guilhermebteixeira/trabalhoaps/blob/master/P9.png))
