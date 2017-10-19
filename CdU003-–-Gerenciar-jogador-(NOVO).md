@@ -23,7 +23,7 @@ P4. O sistema apresenta uma lista com as denúncias. ([PROTÓTIPO](https://githu
 
 P5. O administrador seleciona uma denúncia a ser analisada. ([RN003](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn003))
 
-P6. O sistema apresenta as opções para analisar a denúncia. 
+P6. O sistema apresenta as opções para analisar a denúncia.([RN004](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn004)), 
 ([PROTÓTIPO](https://github.com/guilhermebteixeira/trabalhoaps/blob/master/P6.png))
 
 P7. O administrador assiste a partida.
@@ -40,7 +40,7 @@ P11. O administrador escolhe banir temporariamente. (A1,A2)
 
 P12. O sistema apresenta um campo de texto para o administrador descrever o motivo da punição. ([PROTÓTIPO](https://github.com/guilhermebteixeira/trabalhoaps/blob/master/P12.png))
 
-P13. O administrador preenche o campo de texto.
+P13. O administrador preenche o campo de texto. ([RN005](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn005))
 
 P14. O sistema modifica o estado do jogador.([RN002](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn002-2)),([PROTÓTIPO](https://github.com/guilhermebteixeira/trabalhoaps/blob/master/P13.png))
 
@@ -61,8 +61,8 @@ A1.5. O administrador é redirecionado para P14.
  
  
  
- ([RN004](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn004))
- ([RN005](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn005))
+ 
+ 
  ([MSG001](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg001-2))
  ([MSG002](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg002-2))
  ([MSG003](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg003-1)) 
