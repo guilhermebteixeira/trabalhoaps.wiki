@@ -12,27 +12,32 @@ Atores: Administrador.
 
 ## Fluxo Principal de Eventos:
 
-P1. O administrador solicita gerenciar jogador.
+P1. O administrador solicita gerenciar jogador. 
 
 P2. O sistema notifica sobre a presença de novas denúncias. ([MSG001](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg001))
+([PROTÓTIPO](https://app.moqups.com/ShadowBRHu3/ol5QEHKhyg/view/page/aa9df7b72))
 
 P3. O administrador solicita ver as denúncias. (E1)
 
-P4. O sistema apresenta uma lista com as denúncias. ([MSG002](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg002), [RNG003](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn003)) ([LINK](https://app.moqups.com/ShadowBRHu3/ol5QEHKhyg/view/page/ab40e9361))
+P4. O sistema apresenta uma lista com as denúncias. ([MSG002](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg002), [RNG003](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn003)) ([PROTÓTIPO](https://app.moqups.com/ShadowBRHu3/ol5QEHKhyg/view/page/ab40e9361))
 
 P5. O administrador seleciona uma denúncia a ser analisada.
 
 P6. O sistema apresenta as opções para analisar a denúncia. ([MSG005](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg005))
+([PROTÓTIPO](https://app.moqups.com/ShadowBRHu3/ol5QEHKhyg/view/page/a84b63d67))
 P6.1 O administrador assiste a partida.
 P6.2 O administrador solicita o histórico do jogador denunciado.,
 
 P7. O administrador informa o novo estado da denúncia. ([RN004](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn004), E1)
+([PROTÓTIPO](https://app.moqups.com/ShadowBRHu3/ol5QEHKhyg/view/page/a589a391f))
 
 P8. O sistema apresenta as opções para o administrador gerenciar o jogador.
 
 P9. O administrador escolhe banir temporariamente. (A1,A2)
+([PROTÓTIPO](https://app.moqups.com/ShadowBRHu3/ol5QEHKhyg/view/page/a73dc53c2))
 
 P10. O sistema modifica o estado do jogador. ([RN002](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn002-2))
+([PROTÓTIPO](https://app.moqups.com/ShadowBRHu3/ol5QEHKhyg/view/page/a0895010c))
 
 ## Fluxos Alternativos:
 
