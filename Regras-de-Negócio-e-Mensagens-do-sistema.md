@@ -38,7 +38,7 @@ O usuário entra em uma fila de espera para se conectar ao servidor.
 ### * MSG002: 
 "Partida encontrada com sucesso"
 
-## CdU003 – Gerenciar Jogador
+## CdU003 – Gerenciar Jogador (NOVO)
 
 ## **Regras de Negócio:**
 
