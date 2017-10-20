@@ -69,7 +69,7 @@ O administrador deve enviar um mensagem para o jogador punido.
 "Análise conclúida."
 
 ### * MSG004:
-"Selecione um jogador para visualizar suas respectivas informações."
+"Você deve escrever os motivos da punição."
 
 ### * MSG005:
 "Selecione uma denúncia a ser analisada."
