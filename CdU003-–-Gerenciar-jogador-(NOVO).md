@@ -42,7 +42,7 @@ P12. O sistema apresenta um campo de texto para o administrador descrever o moti
 
 P13. O administrador preenche o campo de texto. ([RN005](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn005))
 
-P14. O sistema modifica o estado do jogador.([RN002](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn002-2)),([PROTÓTIPO](https://github.com/guilhermebteixeira/trabalhoaps/blob/master/P13.png)),((([MSG003](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg003-1))
+P14. O sistema modifica o estado do jogador.([RN002](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn002-2)),([PROTÓTIPO](https://github.com/guilhermebteixeira/trabalhoaps/blob/master/P13.png)),([MSG003](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg003-1))
 
 ## Fluxos Alternativos:
 
