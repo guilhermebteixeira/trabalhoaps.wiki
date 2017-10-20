@@ -19,7 +19,7 @@ P2. O sistema notifica sobre a presença de novas denúncias.([RN001](https://gi
 
 P3. O administrador solicita ver as denúncias. 
 
-P4. O sistema apresenta uma lista com as denúncias.([MSG002](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg002-2))([PROTÓTIPO](https://github.com/guilhermebteixeira/trabalhoaps/blob/master/P4.png))
+P4. O sistema apresenta uma lista com as denúncias. ([MSG002](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg002-2)),([PROTÓTIPO](https://github.com/guilhermebteixeira/trabalhoaps/blob/master/P4.png))
 
 P5. O administrador seleciona uma denúncia a ser analisada. ([RN003](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn003))
 
@@ -35,7 +35,7 @@ P9. O administrador informa o novo estado da denúncia.
 
 P10. O sistema apresenta as opções para o administrador gerenciar o jogador. ([MSG001](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg001-2))
 
-P11. O administrador escolhe banir temporariamente. (A1,A2)
+P11. O administrador escolhe banir temporariamente. ([A1](https://github.com/guilhermebteixeira/trabalhoaps/wiki/CdU003-%E2%80%93-Gerenciar-jogador-(NOVO)#fluxos-alternativos),[A2](https://github.com/guilhermebteixeira/trabalhoaps/wiki/CdU003-%E2%80%93-Gerenciar-jogador-(NOVO)#fluxos-alternativos))
 ([PROTÓTIPO](https://github.com/guilhermebteixeira/trabalhoaps/blob/master/P11.png))
 
 P12. O sistema apresenta um campo de texto para o administrador descrever o motivo da punição. ([PROTÓTIPO](https://github.com/guilhermebteixeira/trabalhoaps/blob/master/P12.png))
@@ -43,6 +43,8 @@ P12. O sistema apresenta um campo de texto para o administrador descrever o moti
 P13. O administrador preenche o campo de texto. ([RN005](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn005))
 
 P14. O sistema modifica o estado do jogador.([RN002](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn002-2)),([PROTÓTIPO](https://github.com/guilhermebteixeira/trabalhoaps/blob/master/P13.png)),([MSG003](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg003-1))
+
+P15. O sistema notifica o jogador punido. ([MSG005](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg005))
 
 ## Fluxos Alternativos:
 
@@ -58,20 +60,18 @@ A1.4. O sistema apresenta para o jogador a mensagem do administrador.
 
 A1.5. O administrador é redirecionado para P14.
 
- ([MSG003](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg003-1)) 
- ([MSG005](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg005))
 
 **A2. O administrador escolhe cancelar assinatura.**
 
-A2.1. O administrador solicita as ferramentas de gerenciamento.
+A2.1. Em P11, o sistema apresenta um campo de texto para o administrador modificar o tipo de assinatura.
 
-A2.2. O sistema apresenta as ferramentas. 
+A2.2. O administrador preenche o campo de texto.
 
-A2.3. O administrador escolhe uma determinada ferramenta.
+A2.3. O sistema altera a assinatura do jogador.
 
-A2.4. O sistema apresenta determinada ferramenta.
+A2.4. O sistema apresenta para o jogador o tipo da assinatura.
 
-A2.5. O administrador solicita a alteração de estado do jogador
+A2.5. O administrador é redirecionado para P14.
 
 ## Fluxos de Exceção:
 
