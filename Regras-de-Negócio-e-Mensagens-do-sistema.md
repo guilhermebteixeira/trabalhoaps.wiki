@@ -72,4 +72,4 @@ O administrador deve enviar um mensagem para o jogador punido.
 "Você deve escrever os motivos da punição."
 
 ### * MSG005:
-"Selecione uma denúncia a ser analisada."
+"Você sofreu algum tipo de punição, veja a mensagem do administrador para saber mais detalhes"
