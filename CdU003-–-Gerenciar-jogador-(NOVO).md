@@ -76,10 +76,8 @@ A2.5. O administrador solicita a alteração de estado do jogador
 
 ## Fluxos de Exceção:
 
-**E1. O administrador verificou que a denúncia não procede.**
+**E1. O administrador não preencheu o campo de texto.**
 
-E1.1. O administrador solicita a exibição de novas denúncias.
+E1.1. O administrador em P12 ou A1.2 OU A2.2 não preenche o campo. ([MSG004](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg004))
 
-E1.2. O sistema notifica os envolvidos. 
-
-E1.3. O administrador é redirecionado para P4.
+E1.2. O sistema o redireciona o administrador para a mesma página de preencher o campo. 
