@@ -19,7 +19,7 @@ P2. O sistema notifica sobre a presença de novas denúncias.([RN001](https://gi
 
 P3. O administrador solicita ver as denúncias. 
 
-P4. O sistema apresenta uma lista com as denúncias. ([PROTÓTIPO](https://github.com/guilhermebteixeira/trabalhoaps/blob/master/P4.png))
+P4. O sistema apresenta uma lista com as denúncias.([MSG002](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg002-2))([PROTÓTIPO](https://github.com/guilhermebteixeira/trabalhoaps/blob/master/P4.png))
 
 P5. O administrador seleciona uma denúncia a ser analisada. ([RN003](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn003))
 
@@ -59,7 +59,6 @@ A1.4. O sistema apresenta para o jogador a mensagem do administrador.
 A1.5. O administrador é redirecionado para P14.
 
  ([MSG003](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg003-1)) 
- ([MSG004](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg004))
  ([MSG005](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-msg005))
 
 **A2. O administrador escolhe cancelar assinatura.**
