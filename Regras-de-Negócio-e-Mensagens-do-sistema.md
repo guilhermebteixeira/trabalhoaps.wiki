@@ -73,9 +73,3 @@ O administrador deve enviar um mensagem para o jogador punido.
 
 ### * MSG005:
 "Selecione uma denúncia a ser analisada."
-
-### * MSG006:
-"Nenhuma denúncia encontrada! Dia de sucesso!"
-
-### * MSG007:
-"Nenhum novo pagamento encontrado!"
