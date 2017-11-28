@@ -1,4 +1,3 @@
-![Diagrama](https://github.com/guilhermebteixeira/trabalhoaps/blob/master/Notificar%20administrador.png)
 
 ![Diagrama](https://github.com/guilhermebteixeira/trabalhoaps/blob/master/Analisar%20DenunciaF.png)
 
