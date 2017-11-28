@@ -42,7 +42,7 @@ P12. O sistema apresenta as opções para o administrador gerenciar o jogador. (
 P13. O administrador escolhe banir temporariamente. ([A1](https://github.com/guilhermebteixeira/trabalhoaps/wiki/CdU003-%E2%80%93-Gerenciar-jogador-(NOVO)#fluxos-alternativos),[A2](https://github.com/guilhermebteixeira/trabalhoaps/wiki/CdU003-%E2%80%93-Gerenciar-jogador-(NOVO)#fluxos-alternativos))
 ([PROTÓTIPO](https://github.com/guilhermebteixeira/trabalhoaps/blob/master/P11.png))
 
-P14. O sistema apresenta um campo de texto para o administrador descrever o motivo da punição. ([PROTÓTIPO](https://github.com/guilhermebteixeira/trabalhoaps/blob/master/P12.png))
+P14. O sistema apresenta um campo de texto para o administrador descrever o motivo da punição e informar o tempo. ([PROTÓTIPO](https://github.com/guilhermebteixeira/trabalhoaps/blob/master/P12.png))
 
 P15. O administrador preenche o campo de texto. ([RN005](https://github.com/guilhermebteixeira/trabalhoaps/wiki/Regras-de-Neg%C3%B3cio-e-Mensagens-do-sistema#-rn005))
 
